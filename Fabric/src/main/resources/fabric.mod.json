@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "fastercrouching",
-  "version": "2.8",
+  "version": "2.9",
 
   "name": "Faster Crouching",
   "description": "Set the crouch/sneak speed of players to be the same as when walking and sprinting.",
@@ -26,7 +26,7 @@
     "fabric-api": "*",
     "minecraft": ">=26.1",
     "java": ">=25",
-    "collective": ">=8.67"
+    "collective": ">=9.11"
   },
 
   "custom": {
@@ -44,10 +44,10 @@
 	  "If you would like to contribute too, check out https://serilum.com/donate",
 	  " ",
 	  "Membership sponsors:",
-	  " AnyankaT",
 	  " aternosorg",
 	  " Cherriesaurus",
 	  " Linda Jansen",
+	  " losivart",
 	  " MWS",
 	  " Tyler Behl"
   ]
